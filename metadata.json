@@ -1,0 +1,6 @@
+{
+  "name": "Apna School — Multi School Management System",
+  "description": "A modern multi-school SaaS management platform featuring school onboarding, Super Admin approvals, student admissions, classes, teachers, salary distribution, marksheets, fee management, and A4 printing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
